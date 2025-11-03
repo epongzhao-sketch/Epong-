@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Multimodal Studio",
+  "description": "An advanced content analysis and creation suite powered by Gemini. Upload videos for a complete shot-by-shot breakdown and screenplay generation, analyze images with custom prompts, transcribe audio from your microphone, and chat with a helpful AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

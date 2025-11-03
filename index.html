@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini Multimodal Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            typography: (theme) => ({
+              DEFAULT: {
+                css: {
+                  '--tw-prose-body': theme('colors.dark-text-secondary'),
+                  '--tw-prose-headings': theme('colors.dark-text'),
+                  '--tw-prose-lead': theme('colors.dark-text-secondary'),
+                  '--tw-prose-links': theme('colors.brand-primary'),
+                  '--tw-prose-bold': theme('colors.dark-text'),
+                  '--tw-prose-counters': theme('colors.dark-text-secondary'),
+                  '--tw-prose-bullets': theme('colors.dark-text-secondary'),
+                  '--tw-prose-hr': theme('colors.gray.700/50'),
+                  '--tw-prose-quotes': theme('colors.dark-text'),
+                  '--tw-prose-quote-borders': theme('colors.gray.700/50'),
+                  '--tw-prose-captions': theme('colors.dark-text-secondary'),
+                  '--tw-prose-code': theme('colors.dark-text'),
+                  '--tw-prose-pre-code': theme('colors.dark-text-secondary'),
+                  '--tw-prose-pre-bg': theme('colors.dark-bg'),
+                  '--tw-prose-th-borders': theme('colors.gray.700/50'),
+                  '--tw-prose-td-borders': theme('colors.gray.700/50'),
+                },
+              },
+            }),
+            colors: {
+              'brand-primary': '#4285F4',
+              'brand-secondary': '#DB4437',
+              'brand-accent': '#F4B400',
+              'brand-success': '#0F9D58',
+              'dark-bg': '#1e1f22',
+              'dark-card': '#2b2d31',
+              'dark-text': '#f2f3f5',
+              'dark-text-secondary': '#949ba4',
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-dark-bg text-dark-text antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
